@@ -1,0 +1,515 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teori — Starling Bank sebagai Bank Digital dari Inggris</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="76597701dcee3401===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-red-orange': '#EA580C',
+        'secondary-teal': '#0D9488',
+        'tertiary-yellow': '#EAB308',
+        'success': '#16A34A',
+        'warning': '#EAB308',
+        'info': '#0D9488',
+        'light-primary': '#A33900',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#CC4900',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#86F2E4',
+        'light-on-secondary-container': '#006F66',
+        'light-tertiary': '#755800',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEFD3',
+        'light-on-tertiary-container': '#3F2E00',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#261813',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#EFD4CB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF8F6',
+        'light-surface-container': '#FFF1EC',
+        'light-surface-container-high': '#FFE9E2',
+        'light-surface-container-highest': '#F8DDD4',
+        'light-on-surface': '#261813',
+        'light-surface-variant': '#FFDBCE',
+        'light-on-surface-variant': '#5A4138',
+        'light-outline': '#8E7166',
+        'light-outline-variant': '#E2BFB2',
+        'dark-primary': '#FFB599',
+        'dark-on-primary': '#5A1C00',
+        'dark-primary-container': '#F66018',
+        'dark-on-primary-container': '#401100',
+        'dark-secondary': '#6BD8CB',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#29A195',
+        'dark-on-secondary-container': '#001D1A',
+        'dark-tertiary': '#F7BE1D',
+        'dark-on-tertiary': '#3F2E00',
+        'dark-tertiary-container': '#B68A00',
+        'dark-on-tertiary-container': '#2C1F00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D100B',
+        'dark-on-background': '#F8DDD4',
+        'dark-surface': '#1D100B',
+        'dark-surface-dim': '#1D100B',
+        'dark-surface-bright': '#46352F',
+        'dark-surface-container-lowest': '#170B07',
+        'dark-surface-container-low': '#261813',
+        'dark-surface-container': '#2B1C17',
+        'dark-surface-container-high': '#362621',
+        'dark-surface-container-highest': '#42312B',
+        'dark-on-surface': '#F8DDD4',
+        'dark-surface-variant': '#5A4138',
+        'dark-on-surface-variant': '#E2BFB2',
+        'dark-outline': '#A98A7E',
+        'dark-outline-variant': '#5A4138',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,600;0,700;1,600&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-surface-variant selection:text-light-on-surface">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Academic Navigation (Shell Parity) -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../starling-case-study/StarlingCaseStudy.html" class="flex items-center gap-gutter-sm text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change">
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Studi Kasus Akademik" class="inline-block w-2.5 h-2.5 rounded-full bg-light-primary shrink-0"></span>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Studi Kasus Starling Bank</span>
+        </a>
+
+        <!-- Desktop 5-Menu Navbar -->
+        <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../starling-case-study/StarlingCaseStudy.html" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent py-gutter-xs transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Judul</span>
+          </a>
+          <a href="../pendahuluan/Pendahuluan.html" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent py-gutter-xs transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Pendahuluan</span>
+          </a>
+          <a href="#teori" class="nav-link font-label text-label-lg text-light-primary border-b-2 border-light-primary py-gutter-xs transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Teori</span>
+          </a>
+          <a href="../pembahasan/Pembahasan.html" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent py-gutter-xs transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Pembahasan</span>
+          </a>
+          <a href="../kesimpulan-dan-saran/KesimpulanDanSaran.html" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary border-b-2 border-transparent py-gutter-xs transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Kesimpulan dan Saran</span>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu-panel" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+          <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <nav id="mobile-menu-panel" aria-label="Navigasi Seluler" class="hidden md:hidden bg-light-surface-container-low border-t border-light-outline-variant px-gutter-md py-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="../starling-case-study/StarlingCaseStudy.html" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:bg-light-surface rounded px-gutter-md py-gutter-sm">
+            <span data-design-text-token="label-lg">1. Judul</span>
+          </a>
+          <a href="../pendahuluan/Pendahuluan.html" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:bg-light-surface rounded px-gutter-md py-gutter-sm">
+            <span data-design-text-token="label-lg">2. Pendahuluan</span>
+          </a>
+          <a href="#teori" class="mobile-nav-link font-label text-label-lg text-light-primary bg-light-surface rounded px-gutter-md py-gutter-sm border border-light-outline-variant">
+            <span data-design-text-token="label-lg">3. Teori</span>
+          </a>
+          <a href="../pembahasan/Pembahasan.html" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:bg-light-surface rounded px-gutter-md py-gutter-sm">
+            <span data-design-text-token="label-lg">4. Pembahasan</span>
+          </a>
+          <a href="../kesimpulan-dan-saran/KesimpulanDanSaran.html" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:bg-light-surface rounded px-gutter-md py-gutter-sm">
+            <span data-design-text-token="label-lg">5. Kesimpulan dan Saran</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- TEORI VIEW -->
+      <section id="teori" class="relative min-h-[calc(100vh-4rem)] overflow-hidden bg-light-surface text-light-on-surface">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAqA8gtnPjzbENCKXqEDVF1IJUOmZrfkaUeoEzxvjPc4XfKPSM0rnGSl8ZGIggJoisiBQ63PqK9yH4gCslOp5qs9O1P_nGUwgyjnwr9PiOaIRDWv4ACQfm6MMZqUBVP02CqVo7ie8T6_paKEMK0crFS0KOuVn9ebRMwWTVjP6pT6DhKke6c2w2hRYYaShzq0C8Jfcx7sBGFV49czzy_RoH9JBTuY-ZFvPW7j2tXKEhWhf9Aaxf5_Yf5-w" alt="Latar belakang arsitektur cerah untuk bagian teori studi kasus" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="a14494967cd3454f===../../images/pendahuluan_bg.jpg">
+        <div class="absolute inset-0 bg-gradient-to-b from-light-surface/95 via-light-surface/90 to-light-surface-container-low/95"></div>
+
+        <div class="relative z-10 border-b border-light-outline-variant bg-light-surface/85">
+          <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">BAGIAN 02</span>
+            <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-secondary text-balance" data-design-text-token="headline-lg">
+              Landasan Teori dan Profil Institusi
+            </h1>
+          </div>
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-lg">
+
+          <!-- BARIS TEORI I + MENU VIEW PDF DI SEBELAHNYA -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+            <!-- KOTAK DROPDOWN 1: TEORI I (Tertutup di awal) -->
+            <div id="teori-1-box" class="lg:col-span-12 bg-light-surface/95 border border-light-outline-variant rounded-md overflow-hidden">
+              <button type="button" data-accordion-toggle="teori-1-content" data-accordion-box="teori-1-box" data-accordion-pdf="teori-1-pdf" aria-expanded="false" aria-controls="teori-1-content" class="w-full px-gutter-lg md:px-gutter-xl py-gutter-lg flex items-center justify-between gap-gutter-md text-left hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-mono text-label-sm shrink-0" data-design-text-token="label-sm">TEORI I</span>
+                  <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Bank Digital</span>
+                </div>
+                <span class="accordion-icon material-symbols-outlined text-title-lg text-light-primary transition-transform duration-state-change ease-state-change" aria-hidden="true">expand_more</span>
+              </button>
+
+              <div id="teori-1-content" class="hidden border-t border-light-outline-variant px-gutter-lg md:px-gutter-xl py-gutter-lg flex flex-col gap-gutter-lg">
+                <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+                  <p class="font-body text-body-lg text-light-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">Perkembangan teknologi digital mendorong munculnya neobank sebagai model perbankan yang menyediakan layanan keuangan sepenuhnya secara online. Menurut Temelkov (2022), neobank menjalankan aktivitas perbankan tanpa kantor fisik dengan memanfaatkan aplikasi seluler maupun desktop sebagai sarana interaksi dengan nasabah. Model ini menawarkan keunggulan berupa kemudahan akses, proses layanan yang lebih cepat, biaya operasional yang efisien, dan pengalaman pengguna yang berorientasi pada kebutuhan nasabah. Temelkov juga mencantumkan Starling Bank sebagai salah satu neobank asal Inggris yang didirikan pada tahun 2014. Kehadiran Starling Bank menunjukkan penerapan model perbankan digital yang berkembang seiring perubahan kebutuhan masyarakat. Untuk memahami latar belakang pembentukan bank tersebut, pengalaman pendirinya menjadi salah satu aspek yang relevan untuk dibahas.</p>
+                </article>
+
+                <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+                  <p class="font-body text-body-lg text-light-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">Latar belakang pendirian Starling Bank dijelaskan oleh Anne Boden dalam bukunya Banking On It: How I Disrupted an Industry and Changed the Way We Manage Our Money For Ever (2021). Boden menceritakan pengalamannya di industri perbankan konvensional yang memperlihatkan adanya proses layanan yang kurang efisien dan belum sepenuhnya berorientasi pada nasabah. Salah satu upaya perbaikan yang pernah dilakukannya adalah melalui inisiatif Process Reinvention di AIB. Inisiatif tersebut menyederhanakan proses perbankan melalui teknologi digital, termasuk pembukaan rekening dan pengajuan kredit secara online. Pengalaman tersebut membentuk pandangannya bahwa teknologi dapat meningkatkan efisiensi layanan sekaligus memperbaiki pengalaman nasabah. Pemikiran inilah yang kemudian menjadi salah satu landasan dalam membangun Starling Bank sebagai bank digital.</p>
+                </article>
+
+                <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+                  <p class="font-body text-body-lg text-light-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">Gagasan tersebut diwujudkan melalui penerapan teknologi digital dalam operasional Starling Bank, sebagaimana dijelaskan oleh Citterio, Marques, dan Tanda (2025). Penelitian tersebut menyebutkan bahwa Starling Bank menyediakan layanan perbankan bagi nasabah individu maupun usaha kecil dan menengah (UKM). Infrastruktur operasionalnya menggunakan sistem berbasis cloud melalui Amazon Web Services (AWS), sedangkan analisis data berbasis AI dan Machine Learning memanfaatkan Google BigQuery. Starling Bank juga menerapkan Open Banking API untuk mengintegrasikan layanan dengan mitra seperti Moneybox, SumUp, Currencycloud, dan Vitesse. Integrasi tersebut mendukung penyediaan layanan investasi, pembayaran pedagang, pembayaran internasional, serta layanan perbendaharaan. Penggunaan teknologi tersebut memperlihatkan bagaimana Starling Bank mengembangkan layanan perbankan melalui infrastruktur digital dan kolaborasi dengan penyedia layanan keuangan lainnya.</p>
+                </article>
+
+                <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+                  <p class="font-body text-body-lg text-light-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">Selain teknologi yang digunakan dalam operasionalnya, pembangunan infrastruktur sistem Starling Bank juga dibahas dalam buku Cloud Native Transformation: Practical Patterns for Innovation karya Reznik, Dobson, dan Gienow (2019). Khususnya pada Bab 14 berjudul Building a Bank in a Year: Starling Bank Case Study, yang ditulis oleh Greg Hawkins, mantan CTO Starling Bank periode 2016–2018. Bab tersebut menjelaskan pembangunan sistem perbankan Starling dari awal dengan pendekatan cloud-native. Starling mengembangkan sistem perbankan secara menyeluruh (full-stack banking system) dan menjalankan infrastrukturnya sepenuhnya melalui cloud. Pembahasannya mencakup arsitektur sistem, pengembangan aplikasi, continuous delivery, pendekatan You Build It, You Run It, serta resilient architecture. Hal ini menunjukkan bahwa penerapan teknologi Starling Bank tidak hanya berfokus pada layanan digital, tetapi juga pada pembangunan dan pengelolaan infrastruktur sistem secara terintegrasi.</p>
+                </article>
+              </div>
+            </div>
+
+            <!-- MENU VIEW PDF DI SEBELAH KOTAK TEORI I -->
+            <aside id="teori-1-pdf" aria-label="Menu View PDF" class="hidden lg:col-span-4 lg:sticky lg:top-24 bg-light-surface/95 border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md opacity-0 translate-y-2 transition-all duration-300 ease-out">
+              <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">picture_as_pdf</span>
+                  <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">View PDF</h2>
+                </div>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2 Dokumen</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <a href="../../uploads/9780241453599-sample-5a6c6f.pdf" target="_blank" rel="noopener noreferrer" class="w-full text-left p-gutter-md rounded-md border border-light-outline-variant bg-light-tertiary-container/55 hover:bg-light-tertiary-container/85 hover:border-light-primary transition-colors duration-state-change ease-state-change flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Banking On It</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Anne Boden (2021) · 29 hlm</span>
+                  </div>
+                  <span class="material-symbols-outlined text-title-md text-light-tertiary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+
+                <a href="../../uploads/preview-9781492048879_a49444673-ef4e94.pdf" target="_blank" rel="noopener noreferrer" class="w-full text-left p-gutter-md rounded-md border border-light-outline-variant bg-light-tertiary-container/55 hover:bg-light-tertiary-container/85 hover:border-light-primary transition-colors duration-state-change ease-state-change flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Cloud Native Transformation</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Reznik, Dobson, &amp; Gienow (2019) · 54 hlm</span>
+                  </div>
+                  <span class="material-symbols-outlined text-title-md text-light-tertiary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </aside>
+
+          </div>
+
+          <!-- BARIS TEORI II + MENU VIEW PDF DI SEBELAHNYA -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+            <!-- KOTAK DROPDOWN 2: TEORI II (Terpisah & Tertutup di awal) -->
+            <div id="teori-2-box" class="lg:col-span-12 bg-light-surface/95 border border-light-outline-variant rounded-md overflow-hidden">
+              <button type="button" data-accordion-toggle="teori-2-content" data-accordion-box="teori-2-box" data-accordion-pdf="teori-2-pdf" aria-expanded="false" aria-controls="teori-2-content" class="w-full px-gutter-lg md:px-gutter-xl py-gutter-lg flex items-center justify-between gap-gutter-md text-left hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="px-gutter-sm py-gutter-xs rounded bg-light-secondary text-light-on-secondary font-mono text-label-sm shrink-0" data-design-text-token="label-sm">TEORI II</span>
+                  <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Sejarah Perusahaan</span>
+                </div>
+                <span class="accordion-icon material-symbols-outlined text-title-lg text-light-secondary transition-transform duration-state-change ease-state-change" aria-hidden="true">expand_more</span>
+              </button>
+
+              <div id="teori-2-content" class="hidden border-t border-light-outline-variant px-gutter-lg md:px-gutter-xl py-gutter-lg flex flex-col gap-gutter-lg">
+                <!-- Milestone Timeline (Grafis Terbuka) -->
+                <div class="py-gutter-sm flex flex-col gap-gutter-md">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Profil dan Sejarah Starling Bank · Linimasa Pendirian</span>
+                    <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2014 – 2018</span>
+                  </div>
+                  <div class="relative">
+                    <!-- Horizontal track on desktop -->
+                    <div class="hidden lg:block absolute top-3.5 left-3.5 right-3.5 h-0.5 bg-light-outline-variant" aria-hidden="true"></div>
+                    <ol class="relative flex flex-col gap-gutter-md border-l-2 border-light-outline-variant pl-gutter-lg ml-3 lg:ml-0 lg:pl-0 lg:border-l-0 lg:grid lg:grid-cols-4 lg:gap-gutter-md">
+                      <li class="relative flex flex-col gap-gutter-xs">
+                        <div class="flex items-center gap-gutter-sm">
+                          <span class="absolute -left-[calc(1.5rem+9px)] lg:static w-7 h-7 rounded-full bg-light-surface border-2 border-light-primary flex items-center justify-center shrink-0 z-10" aria-hidden="true">
+                            <span class="w-2.5 h-2.5 rounded-full bg-light-primary"></span>
+                          </span>
+                          <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">2014</span>
+                        </div>
+                        <p class="font-body text-body-md text-light-on-surface pt-gutter-xs" data-design-text-token="body-md">Didirikan oleh Anne Boden</p>
+                      </li>
+                      <li class="relative flex flex-col gap-gutter-xs">
+                        <div class="flex items-center gap-gutter-sm">
+                          <span class="absolute -left-[calc(1.5rem+9px)] lg:static w-7 h-7 rounded-full bg-light-surface border-2 border-light-secondary flex items-center justify-center shrink-0 z-10" aria-hidden="true">
+                            <span class="w-2.5 h-2.5 rounded-full bg-light-secondary"></span>
+                          </span>
+                          <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary text-light-on-secondary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">Jul 2016</span>
+                        </div>
+                        <p class="font-body text-body-md text-light-on-surface pt-gutter-xs" data-design-text-token="body-md">Memperoleh izin perbankan</p>
+                      </li>
+                      <li class="relative flex flex-col gap-gutter-xs">
+                        <div class="flex items-center gap-gutter-sm">
+                          <span class="absolute -left-[calc(1.5rem+9px)] lg:static w-7 h-7 rounded-full bg-light-surface border-2 border-light-tertiary flex items-center justify-center shrink-0 z-10" aria-hidden="true">
+                            <span class="w-2.5 h-2.5 rounded-full bg-light-tertiary"></span>
+                          </span>
+                          <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary text-light-on-tertiary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">Mei 2017</span>
+                        </div>
+                        <p class="font-body text-body-md text-light-on-surface pt-gutter-xs" data-design-text-token="body-md">Meluncurkan rekening pribadi melalui aplikasi</p>
+                      </li>
+                      <li class="relative flex flex-col gap-gutter-xs">
+                        <div class="flex items-center gap-gutter-sm">
+                          <span class="absolute -left-[calc(1.5rem+9px)] lg:static w-7 h-7 rounded-full bg-light-surface border-2 border-success flex items-center justify-center shrink-0 z-10" aria-hidden="true">
+                            <span class="w-2.5 h-2.5 rounded-full bg-success"></span>
+                          </span>
+                          <span class="px-gutter-sm py-gutter-xs rounded-full bg-success text-light-on-primary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">Mar 2018</span>
+                        </div>
+                        <p class="font-body text-body-md text-light-on-surface pt-gutter-xs" data-design-text-token="body-md">Meluncurkan rekening bisnis</p>
+                      </li>
+                    </ol>
+                  </div>
+                </div>
+
+                <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+                  <p class="font-body text-body-lg text-light-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">
+                    Starling Bank adalah bank digital yang beroperasi di Inggris. Perusahaan ini didirikan pada 2014 oleh Anne Boden. Starling memperoleh izin perbankan pada Juli 2016, meluncurkan rekening pribadi melalui aplikasi pada Mei 2017, lalu meluncurkan rekening bisnis pada Maret 2018. Informasi tersebut dirangkum di <a href="https://www.starlingbank.com/media/" target="_blank" rel="noopener noreferrer" class="text-light-secondary font-bold underline hover:text-light-primary">ruang berita resmi Starling</a>.
+                  </p>
+
+                  <p class="font-body text-body-lg text-light-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">
+                    Starling Bank Limited berwenang beroperasi di bawah Prudential Regulation Authority (PRA) dan diatur oleh PRA serta Financial Conduct Authority (FCA). Dengan demikian, Starling bukan sekadar perusahaan teknologi yang menyediakan aplikasi pembayaran, melainkan bank berizin di Inggris. <a href="https://www.starlingbank.com/legal/account/fscs-protection/" target="_blank" rel="noopener noreferrer" class="text-light-secondary font-bold underline hover:text-light-primary">Informasi perlindungan simpanan Starling</a> mencantumkan status pengaturannya.
+                  </p>
+
+                  <p class="font-body text-body-lg text-light-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">
+                    Layanan Starling mencakup rekening giro pribadi, bisnis, dan gabungan; rekening tabungan tertentu; serta fitur dalam aplikasi untuk mengatur anggaran dan memisahkan dana ke dalam “Spaces”. Starling juga menyediakan layanan Marketplace yang menghubungkan rekening bisnis dengan perangkat lunak akuntansi dan layanan pembayaran. <a href="https://www.starlingbank.com/current-account/" target="_blank" rel="noopener noreferrer" class="text-light-secondary font-bold underline hover:text-light-primary">Halaman rekening Starling</a> dan <a href="https://www.starlingbank.com/business-account/marketplace-for-businesses/" target="_blank" rel="noopener noreferrer" class="text-light-secondary font-bold underline hover:text-light-primary">halaman Business Marketplace</a> menjelaskan beberapa fitur tersebut.
+                  </p>
+
+                  <p class="font-body text-body-lg text-light-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">
+                    Selain layanan perbankan di Inggris, grup Starling menawarkan platform teknologi perbankan bernama Engine by Starling kepada bank lain sebagai layanan perangkat lunak. Karena itu, sebagian angka kinerja perusahaan mencakup kegiatan grup yang lebih luas daripada rekening nasabah bank Inggris saja.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <!-- MENU VIEW PDF DI SEBELAH KOTAK TEORI II -->
+            <aside id="teori-2-pdf" aria-label="Menu View PDF Teori II" class="hidden lg:col-span-4 lg:sticky lg:top-24 bg-light-surface/95 border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md opacity-0 translate-y-2 transition-all duration-300 ease-out">
+              <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">picture_as_pdf</span>
+                  <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">View PDF</h2>
+                </div>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2 Dokumen</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <a href="../../uploads/milamitreva-factors-affecting-neobanks-s-0629a7.pdf" target="_blank" rel="noopener noreferrer" class="w-full text-left p-gutter-md rounded-md border border-light-outline-variant bg-light-tertiary-container/55 hover:bg-light-tertiary-container/85 hover:border-light-primary transition-colors duration-state-change ease-state-change flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Factors Affecting Neobanks Sustainability</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Zoran Temelkov (2022) · 10 hlm</span>
+                  </div>
+                  <span class="material-symbols-outlined text-title-md text-light-tertiary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+
+                <a href="../../uploads/s10693-024-00433-x-66490b.pdf" target="_blank" rel="noopener noreferrer" class="w-full text-left p-gutter-md rounded-md border border-light-outline-variant bg-light-tertiary-container/55 hover:bg-light-tertiary-container/85 hover:border-light-primary transition-colors duration-state-change ease-state-change flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">The Early Days of Neobanks in Europe</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Citterio, Marques, &amp; Tanda (2025) · 47 hlm</span>
+                  </div>
+                  <span class="material-symbols-outlined text-title-md text-light-tertiary shrink-0" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </aside>
+
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+            <a href="../pendahuluan/Pendahuluan.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-lg">Kembali ke Pendahuluan</span>
+            </a>
+            <a href="../pembahasan/Pembahasan.html" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Lanjut ke Pembahasan</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Academic Footer (Shell Parity) -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Materi Akademik Studi Kasus: Starling Bank sebagai Bank Digital dari Inggris
+        </p>
+        <a href="../starling-case-study/StarlingCaseStudy.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-secondary hover:text-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_upward</span>
+          <span data-design-text-token="label-lg">Ke Halaman Judul</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggleBtn = document.getElementById('mobile-menu-toggle');
+      var mobilePanel = document.getElementById('mobile-menu-panel');
+      var mobileIcon = document.getElementById('mobile-menu-icon');
+
+      if (toggleBtn && mobilePanel) {
+        toggleBtn.addEventListener('click', function () {
+          var isHidden = mobilePanel.classList.contains('hidden');
+          if (isHidden) {
+            mobilePanel.classList.remove('hidden');
+            toggleBtn.setAttribute('aria-expanded', 'true');
+            if (mobileIcon) mobileIcon.textContent = 'close';
+          } else {
+            mobilePanel.classList.add('hidden');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+            if (mobileIcon) mobileIcon.textContent = 'menu';
+          }
+        });
+      }
+
+      // Teori I / Teori II Dropdown Accordion Toggles
+      var accordionBtns = document.querySelectorAll('[data-accordion-toggle]');
+      for (var i = 0; i < accordionBtns.length; i++) {
+        accordionBtns[i].addEventListener('click', function () {
+          var targetId = this.getAttribute('data-accordion-toggle');
+          var boxId = this.getAttribute('data-accordion-box');
+          var pdfId = this.getAttribute('data-accordion-pdf');
+          var content = document.getElementById(targetId);
+          var box = boxId ? document.getElementById(boxId) : null;
+          var pdfAside = pdfId ? document.getElementById(pdfId) : null;
+          var icon = this.querySelector('.accordion-icon');
+          var isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+          if (content) {
+            if (isExpanded) {
+              content.classList.add('hidden');
+              this.setAttribute('aria-expanded', 'false');
+              if (icon) icon.classList.remove('rotate-180');
+              if (pdfAside) {
+                pdfAside.classList.add('hidden', 'opacity-0', 'translate-y-2');
+                pdfAside.classList.remove('opacity-100', 'translate-y-0');
+              }
+              if (box) {
+                box.classList.remove('lg:col-span-8');
+                box.classList.add('lg:col-span-12');
+              }
+            } else {
+              content.classList.remove('hidden');
+              this.setAttribute('aria-expanded', 'true');
+              if (icon) icon.classList.add('rotate-180');
+              if (box) {
+                box.classList.remove('lg:col-span-12');
+                box.classList.add('lg:col-span-8');
+              }
+              if (pdfAside) {
+                pdfAside.classList.remove('hidden');
+                requestAnimationFrame(function () {
+                  requestAnimationFrame(function () {
+                    pdfAside.classList.remove('opacity-0', 'translate-y-2');
+                    pdfAside.classList.add('opacity-100', 'translate-y-0');
+                  });
+                });
+              }
+            }
+          }
+        });
+      }
+
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,8 @@
+{
+  "name": "Studi Kasus Starling Bank",
+  "description": "Studi kasus akademik mengenai Starling Bank sebagai bank digital dari Inggris: layanan, landasan teori, kinerja keuangan FY2026, dan tantangan pengelolaan risiko.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
